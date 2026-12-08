@@ -2,6 +2,12 @@
   "note": "Feed for https://glance.co.il/links (the Instagram bio link). Newest first. Updated by the SEO manager when a post or reel is published.",
   "items": [
     {
+      "id": "social-2026-12-09-reel",
+      "title": "מספר הקצאה: כל הכללים",
+      "text": "מתי צריך, איך בודקים, ודוגמאות",
+      "url": "/blog/מספר-הקצאה?utm_source=instagram&utm_medium=social&utm_campaign=mispar-haktzaa&utm_content=social-2026-12-09-reel"
+    },
+    {
       "id": "social-2026-12-07-ig",
       "title": "עוסק פטור: התקרה של 2026 והמדריך המלא",
       "text": "תקרה, פתיחת תיק, מסמכים ומה קורה כשעוברים",
@@ -12,12 +18,6 @@
       "title": "חשבוניות וקבלות ב־29 ₪ לחודש",
       "text": "50 מסמכים בחודש, ניסיון בלי כרטיס אשראי",
       "url": "/invoices?utm_source=instagram&utm_medium=social&utm_campaign=invoices-29&utm_content=social-2026-12-10-ig"
-    },
-    {
-      "id": "social-2026-12-09-reel",
-      "title": "מספר הקצאה: כל הכללים",
-      "text": "מתי צריך, איך בודקים, ודוגמאות",
-      "url": "/blog/מספר-הקצאה?utm_source=instagram&utm_medium=social&utm_campaign=mispar-haktzaa&utm_content=social-2026-12-09-reel"
     }
   ]
 }
