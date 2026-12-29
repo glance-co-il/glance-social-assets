@@ -2,6 +2,11 @@
   "note": "Feed for https://glance.co.il/links (the Instagram bio link). Newest first. Updated by the SEO manager when a post or reel is published.",
   "items": [
     {
+      "id": "social-2026-12-29-morning-reel",
+      "title": "מסך הבית: מה פתוח בעסק",
+      "url": "/guide/dashboard?utm_source=instagram&utm_medium=social&utm_campaign=dashboard&utm_content=social-2026-12-29-morning-reel"
+    },
+    {
       "id": "social-2026-12-28-quote-reel",
       "title": "מהצעת מחיר לחשבונית",
       "url": "/invoices?utm_source=instagram&utm_medium=social&utm_campaign=sales-reels&utm_content=social-2026-12-28-quote-reel"
