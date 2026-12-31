@@ -2,6 +2,11 @@
   "note": "Feed for https://glance.co.il/links (the Instagram bio link). Newest first. Updated by the SEO manager when a post or reel is published.",
   "items": [
     {
+      "id": "social-2026-12-31-ny-reel",
+      "title": "שנה עסקית מוצלחת וקלה עם Glance",
+      "url": "https://glance.co.il/?utm_source=instagram&utm_medium=social&utm_campaign=new-year&utm_content=social-2026-12-31-ny-reel"
+    },
+    {
       "id": "social-2026-12-30-acc-reel",
       "title": "שליחת החומר לרואה החשבון",
       "url": "/guide/reports-accountant?utm_source=instagram&utm_medium=social&utm_campaign=accountant&utm_content=social-2026-12-30-acc-reel"
